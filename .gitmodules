@@ -1,0 +1,18 @@
+[submodule "Rune"]
+	path = Rune
+	url = https://github.com/ChickenChunk579/Rune
+[submodule "Nova"]
+	path = Nova
+	url = https://github.com/ChickenChunk579/Nova
+[submodule "Flux"]
+	path = Flux
+	url = https://github.com/ChickenChunk579/Flux
+[submodule "PureDOOM"]
+	path = PureDOOM
+	url = https://github.com/Daivuk/PureDOOM
+[submodule "miniaudio"]
+	path = miniaudio
+	url = https://github.com/mackron/miniaudio
+[submodule "TinySoundFont"]
+	path = TinySoundFont
+	url = https://github.com/schellingb/TinySoundFont
